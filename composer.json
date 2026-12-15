@@ -9,14 +9,14 @@
     "require": {
         "php": ">=8.4",
         "ext-json": "*",
-        "guzzlehttp/guzzle": "^8.6.2",
+        "guzzlehttp/guzzle": "^8.6.4",
         "psr/http-client": "^1.0",
         "psr/http-factory": "^1.1",
         "psr/http-message": "^1.1 || ^2.0"
     },
     "require-dev": {
         "phpunit/phpunit": "^13.5",
-        "zircote/swagger-php": "^7.13"
+        "zircote/swagger-php": "^7.15"
     },
     "autoload": {
         "psr-4": {
