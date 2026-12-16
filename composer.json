@@ -9,7 +9,7 @@
     "require": {
         "php": ">=8.4",
         "ext-json": "*",
-        "guzzlehttp/guzzle": "^8.6.4",
+        "guzzlehttp/guzzle": "^8.6.5",
         "psr/http-client": "^1.0",
         "psr/http-factory": "^1.1",
         "psr/http-message": "^1.1 || ^2.0"
